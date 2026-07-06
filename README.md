@@ -1,3 +1,5 @@
+live link - https://mansi0905.github.io/simple-portfolio/
+
 # Cloud-Hosted Static Portfolio & CI/CD Pipeline
 
 A modern, high-performance personal portfolio website deployed globally using serverless cloud infrastructure and automated DevOps practices.
